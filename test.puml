@@ -1,0 +1,7 @@
+@startuml
+
+entity Ent #Pink
+
+:User: --> (UseCase1)
+:User: --> (UseCase2)
+@enduml

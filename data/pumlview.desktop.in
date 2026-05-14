@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=pumlview
+GenericName=PlantUML Viewer
+Comment=Live PlantUML diagram viewer with zoom and pan
+Exec=@PUMLVIEW_BIN@ %f
+Icon=image-x-generic
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=text/x-plantuml;
+Keywords=plantuml;uml;diagram;
+StartupNotify=true
+StartupWMClass=org.local.pumlview
